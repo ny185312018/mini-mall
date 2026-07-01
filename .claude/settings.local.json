@@ -5,7 +5,9 @@
       "Write",
       "Bash(npm *)",
       "Bash(git *)",
-      "Bash(node *)"
+      "Bash(node *)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)"
     ],
     "deny": [
       "Bash(rm -rf *)"
